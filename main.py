@@ -1,5 +1,5 @@
 from math import cos, exp
-
+import os
 import taipy.gui.builder as tgb
 from taipy.gui import Gui
 
